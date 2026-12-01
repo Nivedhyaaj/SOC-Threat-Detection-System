@@ -1,0 +1,18 @@
+SOC SECURITY REPORT
+==============================
+Total Events: 17
+Successful Logins: 2
+Failed Logins: 15
+Unique IP Addresses: 6
+
+THREAT ANALYSIS
+==============================
+IP: 192.168.1.20 | Failed Attempts: 5 | Threat: HIGH
+IP: 192.168.1.40 | Failed Attempts: 3 | Threat: MEDIUM
+IP: 192.168.1.50 | Failed Attempts: 1 | Threat: LOW
+IP: 192.168.1.60 | Failed Attempts: 6 | Threat: HIGH
+
+DATA QUALITY
+==============================
+Missing Values: 0
+Duplicate Records: 0
