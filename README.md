@@ -1,6 +1,23 @@
 
 # SOC Threat Detection & Incident Response System
 
+## Project Screenshots
+
+### 1. Security Log Analysis
+![Security Log Analysis](01_security_log_analysis.png.png)
+
+### 2. Automatic Threat Detection
+![Automatic Threat Detection](02_automatic_threat_detection.png.png)
+
+### 3. SOC Threat Distribution
+![Threat Distribution](03_SOC%20Threat%20Distribution%20Chart%20is%20complete.png.png)
+
+### 4. Failed Login Attempts by IP
+![Failed Login Chart](04_failed_login_chart.png.png)
+
+### 5. Complete SOC Security Report
+![SOC Security Report](05_complete_soc_report.png.png)
+
 ## Project Overview
 A Python-based Security Operations Center (SOC) project designed to analyze security logs, detect suspicious activities, identify potential threats, and generate security reports.
 
