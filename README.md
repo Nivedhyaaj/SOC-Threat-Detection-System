@@ -1,0 +1,45 @@
+
+# SOC Threat Detection & Incident Response System
+
+## Project Overview
+A Python-based Security Operations Center (SOC) project designed to analyze security logs, detect suspicious activities, identify potential threats, and generate security reports.
+
+## Objectives
+- Analyze security log data.
+- Detect suspicious login activities.
+- Identify high-risk IP addresses.
+- Classify security events based on threat levels.
+- Generate automated security reports.
+
+## Features
+- Security log analysis using Python and Pandas.
+- Failed login detection.
+- Suspicious IP identification.
+- Threat classification.
+- Data visualization.
+- Automated SOC security reporting.
+
+## Technologies Used
+- Python
+- Google Colab
+- Pandas
+- Matplotlib
+- CSV
+
+## Project Files
+- `SOC_Threat_Detection_System_ipynb.ipynb` – Main project notebook.
+- `SOC_Security_Report.txt` – Security analysis report.
+- `security_logs.csv` – Security log dataset.
+
+## How to Run
+1. Download the project notebook.
+2. Open Google Colab.
+3. Upload the notebook.
+4. Upload `security_logs.csv` when required.
+5. Run the notebook cells sequentially.
+
+## Author
+Nivedhya Aj
+
+## Project Purpose
+This project was developed to understand security log analysis, threat detection, and basic SOC operations using Python.
