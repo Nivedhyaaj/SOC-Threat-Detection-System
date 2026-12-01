@@ -34,6 +34,7 @@ A Python-based Security Operations Center (SOC) project designed to analyze secu
 - Classified 1 IP address as MEDIUM risk.
 - Classified 1 IP address as LOW risk.
 - Generated an automated SOC security report.
+Note: This project uses simulated security log data for educational purposes.
 
 ## Project Screenshots
 
