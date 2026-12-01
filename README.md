@@ -18,6 +18,23 @@
 ### 5. Complete SOC Security Report
 ![SOC Security Report](05_complete_soc_report.png.png)
 
+## Project Results
+
+- Analyzed 17 simulated security events.
+- Identified 15 failed login attempts.
+- Detected 4 IP addresses with failed login activity.
+- Classified 2 IP addresses as HIGH risk.
+- Classified 1 IP address as MEDIUM risk.
+- Classified 1 IP address as LOW risk.
+- Generated an automated SOC security report.
+
+## Future Improvements
+
+- Real-time security log monitoring.
+- Advanced threat detection using Machine Learning.
+- Automated email alerts for suspicious activities.
+- Interactive SOC monitoring dashboard.
+
 ## Project Overview
 A Python-based Security Operations Center (SOC) project designed to analyze security logs, detect suspicious activities, identify potential threats, and generate security reports.
 
